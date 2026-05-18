@@ -1,0 +1,16 @@
+{
+  "purchaseManager": {
+    "username": "student",
+    "password": "Password123"
+  },
+
+  "administrator": {
+    "name": "wissamo wisso",
+    "password": "test"
+  },
+  "user": {
+    "name": "john doe",
+    "password": "test"
+  }
+
+}
